@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26" width="96" height="96" role="img" aria-label="Atilion">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A2342"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.55" y="0.55" width="24.9" height="24.9" rx="6.5" fill="url(#bg)" stroke="#B6F23A" stroke-opacity="0.4" stroke-width="1.1"/>
+  <circle cx="5.2" cy="4.4" r="0.85" fill="#B6F23A"/>
+  <circle cx="7.9" cy="4.4" r="0.85" fill="#F2F5F7" fill-opacity="0.35"/>
+  <circle cx="10.6" cy="4.4" r="0.85" fill="#F2F5F7" fill-opacity="0.35"/>
+  <g fill="none" stroke="#B6F23A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 6.4,11 Q 7,8.4 10,8.4 Q 13.4,8.4 13.4,11.8 L 13.4,19.6"/>
+    <path d="M 13.4,14 L 9.6,14 Q 5.9,14 5.9,16.8 Q 5.9,19.6 9.2,19.6 Q 12,19.6 13.4,17.2"/>
+  </g>
+  <rect x="15.6" y="18.2" width="5.2" height="2.4" rx="0.6" fill="#F2F5F7">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.06s" repeatCount="indefinite"/>
+  </rect>
+</svg>
