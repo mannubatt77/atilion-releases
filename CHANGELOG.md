@@ -3,6 +3,40 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.3.0 — 2026-12-07
+
+Incluye todo lo de la 1.2.0 (que no llegó a publicarse) y además:
+
+### Nuevo
+- **Widget de Codex:** igual al de Claude, para quien usa Codex CLI. Lee el registro local (`~/.codex`) y muestra
+  el porcentaje usado del límite de 5 horas y del semanal, cuándo se reinicia cada uno, los tokens de hoy y de la
+  semana por modelo y si Codex está trabajando. Sin uso en la PC, lleva al uso de la cuenta en chatgpt.com.
+  Aparece solo si Codex se usó en esta PC.
+- **Transparencia de la barra:** clic derecho → *Transparencia de la barra*, seis niveles. Vale para todos los
+  estilos (transparente, vidrio, oscuro y claro).
+- **Temas de widgets:** clic derecho → *Tema de widgets*. Cambian solo la apariencia de los widgets, las cajitas y
+  los paneles:
+  - **batsistemas** (por defecto): el aspecto de siempre, azul noche con borde de acento y resplandor.
+  - **Cristal**: vidrio claro y formas redondeadas.
+  - **Terminal**: negro, esquinas rectas y línea de acento.
+  - **Minimal**: sin fondos ni bordes, solo el contenido.
+
+## 1.2.0 — no publicada (incluida en la 1.3.0)
+
+### Nuevo
+- **Próxima reunión junto al reloj:** lee tus calendarios de Google u Outlook (dirección iCal privada), muestra
+  cuánto falta y, 10 minutos antes, el botón **unirse** a Meet, Teams o Zoom. Aviso 2 minutos antes y agenda
+  de hoy y mañana en el panel.
+- **Mezclador de sonido:** tocando `vol` se elige la salida (parlantes, auriculares, HDMI) y se ajusta el volumen
+  de cada app por separado.
+- **Notificaciones en la barra:** la campana muestra cuántas llegaron y abre un panel agrupado por app.
+- **Batería de Bluetooth:** auriculares, mouse y teclado conectados, en la cajita de indicadores.
+- **Descargas recientes en el dock:** contador, animación al llegar una descarga y archivos para abrir o arrastrar.
+
+### Mejorado
+- La cajita de indicadores tiene partes separadas: red → ajustes rápidos, vol → mezclador, bt → Bluetooth,
+  bat → energía.
+
 ## 1.1.1 — 2026-12-07
 
 ### Corregido

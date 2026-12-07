@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
+  "version": "1.3.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7315605,
-  "sha256": "382ddbcb00ded69ca7050d2935ff26dc583e883b2a6a1a6d172508f5be3c40ab",
-  "notes": "Buscar actualizaciones vuelve a funcionar en las PCs que probaron las primeras versiones. Logo de inicio más grande y buscador más ancho."
+  "size": 7452309,
+  "sha256": "34bfb59fb5b547aab02c602a68127d65bd6154263e93c46c92a37939b28b2d30",
+  "notes": "Widget de Codex, transparencia de la barra y temas de widgets. Además: próxima reunión con botón para unirse, mezclador de sonido, notificaciones, batería de Bluetooth y descargas recientes."
 }
