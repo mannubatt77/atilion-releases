@@ -6,7 +6,7 @@
 
 <p align="center">
   Barra de tareas para Windows 11 con widgets, por <b>bat</b>sistemas.<br><br>
-  <a href="https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe"><b>⬇ Descargar AtilionSetup.exe (versión 1.1.0)</b></a>
+  <a href="https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe"><b>⬇ Descargar AtilionSetup.exe (versión 1.1.1)</b></a>
 </p>
 
 ## Instalar

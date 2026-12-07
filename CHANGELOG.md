@@ -3,6 +3,17 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.1.1 — 2026-12-07
+
+### Corregido
+- **Buscar actualizaciones** decía «sin conexión con el servidor» en las PCs que probaron las primeras versiones:
+  quedaba guardada la dirección vieja de Franja. Ahora se corrige sola, y si el servidor responde pero no
+  encuentra el archivo de versiones, el aviso lo dice con claridad.
+
+### Mejorado
+- Logo de inicio más grande (ocupa casi todo el alto del botón, en los tres tamaños de barra).
+- Buscador más ancho y más alto, con el texto «buscar apps, archivos, cuentas…».
+
 ## 1.1.0 — 2026-12-07
 
 Primera versión con el nombre **Atilion**.
