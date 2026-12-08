@@ -1,0 +1,55 @@
+# Política de privacidad de Atilion
+
+*Última actualización: 8 de diciembre de 2026 · batsistemas*
+
+Atilion es una barra de tareas para Windows. **No tiene cuentas, no tiene publicidad y no envía datos a
+batsistemas.** No hay analíticas ni telemetría. Todo lo que Atilion guarda queda en tu PC.
+
+## Qué guarda en tu PC
+
+- **Ajustes y perfiles** (posición, tema, widgets prendidos, apps ancladas, ciudad del clima, direcciones de
+  tus calendarios y la dirección y el token de Home Assistant si los cargás), en `settings.json` y
+  `perfiles.json` dentro de la carpeta de datos de Atilion.
+- **Un registro de errores** (`log.txt`) para diagnosticar problemas. No incluye contraseñas, tokens ni
+  direcciones de calendario.
+- **El historial del portapapeles** vive solo en memoria y se borra al cerrar Atilion.
+
+## Qué lee de tu PC (sin enviarlo a ningún lado)
+
+Solo para mostrarlo en la barra:
+
+- Uso del procesador, memoria, disco, red, batería, temperaturas, volumen y brillo.
+- Las ventanas y apps abiertas, y los íconos de la bandeja del sistema.
+- Tus notificaciones de Windows, para el contador y el panel de notificaciones.
+- Tu carpeta de Descargas, para las descargas recientes.
+- La biblioteca de Steam, si tenés Steam instalado.
+- Los registros locales de **Claude Code** (`~/.claude`) y de **Codex CLI** (`~/.codex`), para mostrar el uso de
+  tokens y de los límites del plan.
+- Los dispositivos Bluetooth conectados, para mostrar su batería.
+- Tu ubicación de Windows, **solo si la permitís**, para el clima. Si no la permitís, se usa la ciudad que elijas.
+
+## A qué servicios se conecta
+
+Atilion consulta estos servicios directamente desde tu PC. Cada uno recibe tu dirección IP, como cualquier
+página web, y lo que se indica:
+
+| Servicio | Para qué | Qué recibe |
+|---|---|---|
+| Open-Meteo (`api.open-meteo.com`, `geocoding-api.open-meteo.com`) | Clima y búsqueda de ciudades | Coordenadas aproximadas o el nombre de la ciudad |
+| DolarApi (`dolarapi.com`) y ExchangeRate-API (`open.er-api.com`) | Cotizaciones en el buscador | Las monedas consultadas |
+| ipify (`api.ipify.org`) | Mostrar tu IP pública cuando la pedís | Nada más que la consulta |
+| Tus calendarios (Google, Outlook u otros) | Próxima reunión | La dirección privada iCal que cargaste |
+| Tu Home Assistant | Control de la casa | Tu token, solo hacia tu propio servidor |
+
+Al tocar un widget o un resultado del buscador, Atilion puede abrir páginas en tu navegador (por ejemplo
+claude.ai, chatgpt.com o una búsqueda de Google). Lo que pase ahí se rige por la política de cada sitio.
+
+## Tus datos, tu control
+
+- Podés apagar cualquier widget desde el menú (clic derecho sobre la barra → **Widgets**).
+- Al desinstalar Atilion desde la Microsoft Store se borran sus datos.
+- Atilion no está dirigida a menores de 13 años y no recopila datos personales de nadie.
+
+## Contacto
+
+Consultas sobre privacidad: batsistemas — [mbattoia.cnsc@gmail.com](mailto:mbattoia.cnsc@gmail.com)

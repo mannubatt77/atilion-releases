@@ -28,6 +28,10 @@ Antes de abrir el instalador se comprueban su tamaño y su huella SHA-256, que f
 
 Ver el [historial de cambios](CHANGELOG.md).
 
+## Privacidad
+
+Atilion no tiene cuentas, publicidad ni telemetría. Ver la [política de privacidad](PRIVACIDAD.md).
+
 ## Archivos
 
 | Archivo | Para qué |
@@ -35,6 +39,7 @@ Ver el [historial de cambios](CHANGELOG.md).
 | `AtilionSetup.exe` | Instalador de la última versión |
 | `version.json` | Versión, enlace, tamaño y huella SHA-256 que lee el aviso de actualizaciones |
 | `CHANGELOG.md` | Historial de cambios |
+| `PRIVACIDAD.md` | Política de privacidad |
 
 ---
 
