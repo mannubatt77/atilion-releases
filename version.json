@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7698069,
-  "sha256": "c779db554c0abc0fbcac550d0c634f5da04d01f0163a03bc794222adcfec6a68",
-  "notes": "Alertas meteorológicas oficiales (Argentina, EE. UU. y Europa), widgets de GitHub y Playnite, sección Apps en el dock, ícono propio del Explorador, temas en todos los widgets y fútbol con hasta 2 equipos, ligas y últimos resultados."
+  "size": 7728789,
+  "sha256": "ad1b3fa1cc3e356f0ee578ac6433b09b1621fd7c1219d112b8210063d17c7eda",
+  "notes": "Mini explorador «Archivos» en el dock, ordenar widgets, botón Apps estilo terminal e íconos nítidos en Apps; el ícono propio del Explorador ahora aparece también cuando está anclado."
 }

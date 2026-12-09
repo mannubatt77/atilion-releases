@@ -3,6 +3,21 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.2 — 2026-12-09
+
+### Nuevo
+- **Archivos:** mini explorador en el dock con Este equipo, Descargas, Documentos e Imágenes (y Escritorio,
+  Música, Videos y Papelera), los discos con su espacio libre y las últimas descargas.
+- **Ordenar widgets:** clic derecho → Widgets → «Ordenar widgets…». Cada zona de la barra se ordena por separado.
+
+### Mejorado
+- El botón Apps ahora es estilo terminal: «apps» con el cursor titilando.
+
+### Corregido
+- Las apps agregadas desde el botón Apps se veían con íconos chicos y con bordes: ahora usan el mismo ícono
+  que el dock.
+- El ícono propio del Explorador no aparecía cuando estaba anclado en Windows 11.
+
 ## 1.4.1 — 2026-12-09
 
 ### Nuevo
