@@ -3,6 +3,37 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.0 — 2026-12-09
+
+### Nuevo
+- **Barra adaptable:** si no entran todos los widgets (pantallas chicas o muchas apps abiertas), los menos
+  importantes se pliegan y aparece **»**. Tocándolo se ven los widgets plegados en lugar del dock; se vuelve
+  solo a los pocos segundos de sacar el mouse. El logo y las apps nunca quedan tapados.
+- **Calendario del reloj con feriados de Argentina** (oficiales, de argentinadatos.com; sin internet, los fijos,
+  Carnaval y Viernes Santo) y **agenda** de los próximos 7 días si cargaste calendarios.
+- **Widgets nuevos** (apagados de fábrica; clic derecho → Widgets):
+  - **Dólar:** blue y oficial en la barra con ▲/▼ contra el cierre de ayer; en el panel, todas las cotizaciones.
+  - **Fútbol en vivo:** el próximo partido de tu equipo (la Selección de fábrica) en la liga argentina, copas,
+    Mundial, Eliminatorias, Champions y ligas europeas; resultado en vivo y aviso de cada gol.
+  - **Estado de servicios:** Claude, ChatGPT, GitHub, Discord y Cloudflare según sus páginas de estado, con aviso
+    si alguno se cae. WhatsApp no publica su estado: abre los reportes de Downdetector.
+  - **Notas y tareas** con recordatorio (`15m`, `2h`, `18:30`, `21hs`, `mañana 9`).
+  - **Velocidad de internet:** bajada, subida y latencia, con historial de las últimas mediciones.
+- **Traductor rápido:** seleccioná texto en cualquier app y apretá `Ctrl+Alt+T`, o escribí `tr …` en el buscador.
+  Español ↔ inglés, detecta el idioma solo.
+- **Modo juego:** cuadros por segundo también con RivaTuner solo (sin Afterburner) y, al terminar, resumen con
+  FPS promedio, uso de GPU y temperaturas máximas.
+- **Temas de widgets:** **Translúcido** (se ve el fondo de pantalla), **Neón**, **CRT retro**, **Aurora**,
+  **Papel** y **Alto contraste**.
+
+### Mejorado
+- **Primera instalación más liviana:** arrancan prendidos solo recursos de la PC, música, clima, brillo,
+  mantenimiento y notificaciones, así en pantallas chicas (1440×900 o menos) se ven el logo y las apps del dock.
+  El resto se prende desde el asistente de bienvenida o clic derecho → Widgets. Quien actualiza conserva sus widgets.
+- **Temperatura de CPU** también desde **Core Temp**, **AIDA64** (con memoria compartida) y el servidor web de
+  **LibreHardwareMonitor**, además de MSI Afterburner, HWiNFO y LibreHardwareMonitor/OpenHardwareMonitor.
+  Sin ninguno de esos programas abiertos, Windows no informa la temperatura de forma confiable.
+
 ## 1.3.0 — 2026-12-07
 
 Incluye todo lo de la 1.2.0 (que no llegó a publicarse) y además:

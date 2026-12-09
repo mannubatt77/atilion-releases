@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7452309,
-  "sha256": "34bfb59fb5b547aab02c602a68127d65bd6154263e93c46c92a37939b28b2d30",
-  "notes": "Widget de Codex, transparencia de la barra y temas de widgets. Además: próxima reunión con botón para unirse, mezclador de sonido, notificaciones, batería de Bluetooth y descargas recientes."
+  "size": 7572629,
+  "sha256": "af3d699ef4ceb322217bb2f3aa5cbcb3f639632dfb097a6d1896cde5b8fdfa1c",
+  "notes": "Barra adaptable (los widgets que no entran se pliegan en »), feriados y agenda en el calendario, widgets de dólar, fútbol en vivo, estado de servicios, notas y velocidad, traductor rápido, resumen del modo juego, más fuentes de temperatura y seis temas de widgets nuevos."
 }
