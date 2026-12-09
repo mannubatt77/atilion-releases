@@ -3,6 +3,18 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.6 — 2026-12-09
+
+### Nuevo
+- **Eventos propios en el calendario:** tocá un día para agregar uno, con hora o de todo el día. Los días con
+  eventos llevan un punto, y en la agenda se pueden editar o borrar. Avisa 15 minutos antes y a la hora (los
+  de todo el día, a las 9). Si el título termina en «cada año», se repite (cumpleaños, aniversarios).
+
+### Corregido
+- **«Ordenar widgets…»** no abría la ventana.
+- **Paneles:** barras de desplazamiento finas con los colores del tema, y en el tema Translúcido el fondo de
+  los paneles es más opaco para que se lea bien.
+
 ## 1.4.5 — 2026-12-09
 
 ### Corregido
