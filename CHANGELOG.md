@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.7 — 2026-12-09
+
+### Corregido
+- **Ventanas que no abrían:** «Nuevo evento» del calendario, «Ordenar widgets…» y otras ventanas de Atilion
+  fallaban al mostrar sus textos de ayuda. Si alguna vez una no puede abrirse, ahora aparece un aviso.
+
 ## 1.4.6 — 2026-12-09
 
 ### Nuevo
