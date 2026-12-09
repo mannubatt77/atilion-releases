@@ -3,6 +3,17 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.5.0 — 2026-12-09
+
+### Nuevo
+- **Isla dinámica:** una pastilla en el espacio libre de la barra con lo importante del momento: el partido en
+  vivo de tus equipos, la reunión o el evento que está por empezar, el foco corriendo y las alertas de clima.
+  Avisa también cuando cambia la canción o el contexto. Se agranda unos segundos cuando algo cambia (un gol) y
+  al tocarla abre lo que muestra. Se apaga en Widgets → Barra.
+- **Contextos automáticos:** reglas que cambian de perfil solas según lo que estás haciendo: jugando, en una
+  llamada (micrófono o cámara en uso), en un horario, conectado a una red Wi-Fi, con varias pantallas o usando
+  un programa. Al terminar, vuelven tus widgets. Se configuran en Perfil → Contextos automáticos….
+
 ## 1.4.9 — 2026-12-09
 
 ### Corregido

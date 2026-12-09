@@ -1,7 +1,7 @@
 {
-  "version": "1.4.9",
+  "version": "1.5.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7798421,
-  "sha256": "96a4e1d641b1bce513de0d3eca3e6d28864cc61dcec56ab4a688a19c75f94b2c",
-  "notes": "Sonido: el volumen por app busca en todas las salidas de audio (Spotify y otras) y, si Windows no responde, el panel dice por qué."
+  "size": 7838869,
+  "sha256": "8300dd4e11f3d4e12a52082a204631e4a6807360f824a213f6b23ae356c4dbea",
+  "notes": "Atilion 1.5: isla dinámica con lo importante del momento (partido en vivo, reunión, foco, alertas) y contextos automáticos que cambian de perfil solos."
 }
