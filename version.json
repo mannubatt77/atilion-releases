@@ -1,7 +1,7 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7744661,
-  "sha256": "618acc55accd34a836f86a108e0d77a38c80d2c3beb3482c2775aab0dc9d5624",
-  "notes": "Fútbol arreglado: ya no se queda en «buscando…». Muestra el próximo partido y los últimos resultados de tus equipos, y avisa 30 minutos antes, al empezar, en cada gol y al final."
+  "size": 7751317,
+  "sha256": "fcfe938d872d065b863dfbe9a14975b8989553f59f6600aabfbd5cd809cb7215",
+  "notes": "Fútbol: si ESPN rechaza un pedido (error 400), Atilion prueba otras formas de traer los partidos y recuerda cuál funciona."
 }

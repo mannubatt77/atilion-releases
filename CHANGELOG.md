@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.5 — 2026-12-09
+
+### Corregido
+- **Fútbol: «400 (Bad Request)»:** si ESPN rechaza la forma de pedir los partidos, Atilion prueba otras
+  (el día de hoy, la fecha en curso, la ficha y el calendario de cada equipo) y recuerda cuál funciona.
+
 ## 1.4.4 — 2026-12-09
 
 ### Corregido
