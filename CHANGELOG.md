@@ -3,6 +3,13 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.5.1 — 2026-12-09
+
+### Corregido
+- **Isla dinámica que no aparecía:** ahora avisa la canción nueva aunque Spotify tarde en pasar a
+  «reproduciendo», muestra lo que suena si el widget de música está apagado o plegado, se presenta la primera
+  vez y, si hay poco lugar, recorta el texto antes de esconderse.
+
 ## 1.5.0 — 2026-12-09
 
 ### Nuevo
