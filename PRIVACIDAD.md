@@ -8,7 +8,7 @@ batsistemas.** No hay analíticas ni telemetría. Todo lo que Atilion guarda que
 ## Qué guarda en tu PC
 
 - **Ajustes y perfiles** (posición, tema, widgets prendidos, apps ancladas, ciudad del clima, direcciones de
-  tus calendarios y la dirección y el token de Home Assistant si los cargás), en `settings.json` y
+  tus calendarios y los tokens de Home Assistant y GitHub si los cargás, cifrados), en `settings.json` y
   `perfiles.json` dentro de la carpeta de datos de Atilion. Ahí también quedan el equipo de fútbol elegido,
   las últimas cotizaciones del dólar y el historial de pruebas de velocidad.
 - **Tus notas y tareas** (widget de notas), en `notas.json` en la misma carpeta.
@@ -41,6 +41,7 @@ página web, y lo que se indica:
 | Servicio | Para qué | Qué recibe |
 |---|---|---|
 | Open-Meteo (`api.open-meteo.com`, `geocoding-api.open-meteo.com`) | Clima y búsqueda de ciudades | Coordenadas aproximadas o el nombre de la ciudad |
+| Alertas meteorológicas: SMN (`ssl.smn.gob.ar`), NWS (`api.weather.gov`), MeteoAlarm (`feeds.meteoalarm.org`) | Alertas oficiales en Argentina, EE. UU. y Europa (se puede apagar) | SMN: nada (el feed es el mismo para todos; la zona se calcula en tu PC). NWS: coordenadas redondeadas (~1 km). MeteoAlarm: solo el país |
 | DolarApi (`dolarapi.com`) y ExchangeRate-API (`open.er-api.com`) | Cotizaciones en el buscador | Las monedas consultadas |
 | ipify (`api.ipify.org`) | Mostrar tu IP pública cuando la pedís | Nada más que la consulta |
 | DolarApi (`dolarapi.com`) | Widget del dólar | Nada más que la consulta |
@@ -49,6 +50,8 @@ página web, y lo que se indica:
 | Páginas de estado de Anthropic, OpenAI, GitHub, Discord y Cloudflare | Widget de estado de servicios | Nada más que la consulta |
 | MyMemory (`api.mymemory.translated.net`) | Traductor (`tr …` o el atajo) | **El texto que pedís traducir** |
 | Cloudflare (`speed.cloudflare.com`) | Prueba de velocidad, solo cuando tocás «Medir» | Datos de prueba sin contenido |
+| GitHub (`api.github.com`) | Widget de GitHub, solo si cargás tu token | Tu token personal; Atilion solo lee tus pull requests, la CI y los avisos |
+| Playnite (archivo local, sin red) | Widget de juegos de Playnite, solo si instalás la extensión | Nada: la extensión deja la lista en tu PC y Atilion la lee; tocar un juego abre `playnite://` |
 | Tus calendarios (Google, Outlook u otros) | Próxima reunión | La dirección privada iCal que cargaste |
 | Tu Home Assistant | Control de la casa | Tu token, solo hacia tu propio servidor |
 

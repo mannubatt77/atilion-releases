@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7572629,
-  "sha256": "af3d699ef4ceb322217bb2f3aa5cbcb3f639632dfb097a6d1896cde5b8fdfa1c",
-  "notes": "Barra adaptable (los widgets que no entran se pliegan en »), feriados y agenda en el calendario, widgets de dólar, fútbol en vivo, estado de servicios, notas y velocidad, traductor rápido, resumen del modo juego, más fuentes de temperatura y seis temas de widgets nuevos."
+  "size": 7698069,
+  "sha256": "c779db554c0abc0fbcac550d0c634f5da04d01f0163a03bc794222adcfec6a68",
+  "notes": "Alertas meteorológicas oficiales (Argentina, EE. UU. y Europa), widgets de GitHub y Playnite, sección Apps en el dock, ícono propio del Explorador, temas en todos los widgets y fútbol con hasta 2 equipos, ligas y últimos resultados."
 }

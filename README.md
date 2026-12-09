@@ -6,7 +6,7 @@
 
 <p align="center">
   Barra de tareas para Windows 11 con widgets, por <b>bat</b>sistemas.<br><br>
-  <a href="https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe"><b>⬇ Descargar AtilionSetup.exe (versión 1.4.0)</b></a>
+  <a href="https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe"><b>⬇ Descargar AtilionSetup.exe (versión 1.4.1)</b></a>
 </p>
 
 ## Instalar
@@ -40,6 +40,8 @@ Atilion no tiene cuentas, publicidad ni telemetría. Ver la [política de privac
 | `version.json` | Versión, enlace, tamaño y huella SHA-256 que lee el aviso de actualizaciones |
 | `CHANGELOG.md` | Historial de cambios |
 | `PRIVACIDAD.md` | Política de privacidad |
+| `AtilionPlaynite.pext` | Extensión opcional para Playnite (widget de juegos): ver [PLAYNITE.md](PLAYNITE.md) |
+| `GITHUB.md` | Cómo conectar el widget de GitHub |
 
 ---
 

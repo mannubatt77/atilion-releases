@@ -3,6 +3,30 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.1 — 2026-12-09
+
+### Nuevo
+- **Alertas meteorológicas oficiales** en el clima: Argentina (SMN), Estados Unidos (NWS) y Europa (MeteoAlarm).
+  Punto de color en el botón según el nivel, detalle en el panel (tocá la alerta) y aviso cuando aparece una
+  amarilla o mayor. Se apagan desde clic derecho → Estilo del clima. En otros países no hay fuente pública.
+- **Widget de GitHub:** pull requests que te pidieron revisar, la CI de los tuyos y avisos sin leer, con aviso
+  cuando te piden una revisión o falla la CI. Se conecta con un token personal ([instructivo](GITHUB.md)).
+- **Widget de Playnite:** lo que estás jugando, recientes y favoritos de todas tus tiendas; tocás un juego y
+  Playnite lo abre. Necesita la extensión «Atilion» para Playnite ([instructivo](PLAYNITE.md)).
+- **Sección Apps** en el dock: un botón junto a Inicio con tus apps más usadas, sin ocupar lugar en la barra.
+  Clic derecho en una app anclada → «Mover a Apps…».
+- **Ícono propio para el Explorador** en el dock (se puede volver al clásico desde el menú).
+
+### Mejorado
+- **Los temas de widgets ahora se aplican a todos los widgets** (recursos de la PC, clima, música y el resto).
+- **Fútbol:** elegí hasta 2 equipos y las ligas que quieras seguir desde el mismo panel; muestra el partido en
+  vivo, el próximo y los últimos 3 resultados de cada equipo, y la fecha de cada liga.
+- **Notas:** también se agregan desde el buscador escribiendo `nota …` (por ejemplo `nota pagar la luz 18:30`).
+
+### Corregido
+- Los botones de agregar en Notas y Fútbol no abrían nada en algunas PCs: ahora el diálogo se abre después de
+  cerrar el panel y, si algo falla, se avisa en pantalla.
+
 ## 1.4.0 — 2026-12-09
 
 ### Nuevo
