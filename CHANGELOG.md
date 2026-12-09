@@ -3,6 +3,13 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.9 — 2026-12-09
+
+### Corregido
+- **Sonido · volumen por app:** busca las apps en todas las salidas de audio (Windows deja mandar cada app a
+  una distinta), así aparecen Spotify y el resto. Si Windows no responde, el panel dice por qué en lugar de
+  «ninguna app».
+
 ## 1.4.8 — 2026-12-09
 
 ### Nuevo

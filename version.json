@@ -1,7 +1,7 @@
 {
-  "version": "1.4.8",
+  "version": "1.4.9",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7794837,
-  "sha256": "2a350391475bf07b0972e71f9f41fe14f42d95a29f817bcb135bbd43824962d4",
-  "notes": "Barra también en las otras pantallas, arrastrar widgets con Ctrl y formatos de hora y temperatura según la región de Windows."
+  "size": 7798421,
+  "sha256": "96a4e1d641b1bce513de0d3eca3e6d28864cc61dcec56ab4a688a19c75f94b2c",
+  "notes": "Sonido: el volumen por app busca en todas las salidas de audio (Spotify y otras) y, si Windows no responde, el panel dice por qué."
 }
