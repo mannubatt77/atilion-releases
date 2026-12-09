@@ -3,6 +3,15 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.8 — 2026-12-09
+
+### Nuevo
+- **Barra en varias pantallas:** clic derecho → Monitor donde va la barra → «Barra también en las otras
+  pantallas». Cada pantalla extra tiene Inicio, las ventanas abiertas en ella y el reloj, con el mismo tema.
+- **Arrastrar widgets:** mantené Ctrl y arrastrá un widget en la barra para cambiarlo de lugar dentro de su zona.
+- **Formatos según la región de Windows:** hora de 12 o 24 horas, orden día/mes, primer día de la semana del
+  calendario y °C o °F (con km/h o mph). Se pueden forzar en «Formato de hora y temperatura».
+
 ## 1.4.7 — 2026-12-09
 
 ### Corregido

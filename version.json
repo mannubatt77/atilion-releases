@@ -1,7 +1,7 @@
 {
-  "version": "1.4.7",
+  "version": "1.4.8",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7767189,
-  "sha256": "4ba4b4127ebf5e80bda9314c6c0ddd3651279e667cb3a2b356e7a75d923338c4",
-  "notes": "Arregladas las ventanas que no abrían: «Nuevo evento» del calendario y «Ordenar widgets…»."
+  "size": 7794837,
+  "sha256": "2a350391475bf07b0972e71f9f41fe14f42d95a29f817bcb135bbd43824962d4",
+  "notes": "Barra también en las otras pantallas, arrastrar widgets con Ctrl y formatos de hora y temperatura según la región de Windows."
 }
