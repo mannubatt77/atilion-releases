@@ -3,6 +3,18 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.4 — 2026-12-09
+
+### Corregido
+- **Fútbol se quedaba en «buscando…»:** los pedidos de resultados cortaban antes de tiempo y el widget no
+  mostraba el error. Ahora los pedidos son más livianos, se reintenta solo cada 2 minutos y el panel tiene
+  «Reintentar».
+
+### Mejorado
+- **Fútbol:** por cada equipo, el **próximo partido** (día, hora, local o visitante) y los **últimos
+  resultados** aunque sean de hace semanas. **Alerta de partido** 30 minutos antes, cuando empieza, en cada gol
+  y al final. La primera vez revisa todas las ligas; después recuerda dónde juega cada equipo.
+
 ## 1.4.3 — 2026-12-09
 
 ### Nuevo
