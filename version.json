@@ -1,7 +1,7 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7728789,
-  "sha256": "ad1b3fa1cc3e356f0ee578ac6433b09b1621fd7c1219d112b8210063d17c7eda",
-  "notes": "Mini explorador «Archivos» en el dock, ordenar widgets, botón Apps estilo terminal e íconos nítidos en Apps; el ícono propio del Explorador ahora aparece también cuando está anclado."
+  "size": 7730325,
+  "sha256": "bd66e489d419f60c23acb17a6f65239655cbb65f147b5788ed54f127e45894ee",
+  "notes": "Memoria en «Recursos de la PC»: cerrá las apps que más usan o liberá memoria (temporal). Menú de widgets ordenado en grupos y con desplazamiento; el botón de Descargas pasa al panel Archivos."
 }

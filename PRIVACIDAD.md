@@ -23,7 +23,7 @@ Solo para mostrarlo en la barra:
 - Uso del procesador, memoria, disco, red, batería, temperaturas, volumen y brillo.
 - Las ventanas y apps abiertas, y los íconos de la bandeja del sistema.
 - Tus notificaciones de Windows, para el contador y el panel de notificaciones.
-- Tu carpeta de Descargas, para las descargas recientes.
+- Tu carpeta de Descargas, para mostrar las últimas descargas en el panel Archivos.
 - La biblioteca de Steam, si tenés Steam instalado.
 - Los registros locales de **Claude Code** (`~/.claude`) y de **Codex CLI** (`~/.codex`), para mostrar el uso de
   tokens y de los límites del plan.

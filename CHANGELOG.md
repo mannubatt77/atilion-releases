@@ -3,6 +3,21 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.4.3 — 2026-12-09
+
+### Nuevo
+- **Memoria en «Recursos de la PC»:** la lista de apps que más memoria usan ahora tiene una ✕ para cerrarlas
+  (como la X de la ventana: si hay algo sin guardar, la app pregunta) y un botón **Liberar memoria**, que vacía
+  la memoria de trabajo de tus programas. Es un alivio temporal: nunca toca la app que estás usando ni el
+  sistema, y no pide permisos de administrador.
+
+### Mejorado
+- El menú de widgets está agrupado en Barra, Herramientas, Información y Dock, y los menús se desplazan si no
+  entran en la pantalla.
+
+### Quitado
+- El botón de Descargas del dock: las últimas descargas están en el panel Archivos.
+
 ## 1.4.2 — 2026-12-09
 
 ### Nuevo
