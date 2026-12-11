@@ -3,6 +3,17 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.5.2 — 2026-12-11
+
+### Corregido
+- **La isla dinámica ahora tiene lugar:** si la barra está llena, cuando la isla tiene algo para mostrar se
+  pliega detrás de » el widget menos importante, y vuelve cuando la isla se va. No repite la canción si el
+  widget de música está a la vista.
+- **Volumen por app:** la lista de apps del panel de sonido se lee como lo hace el mezclador de Windows. Si
+  igual sale vacía, el mensaje dice cuántas salidas y sesiones de audio vio, para poder diagnosticarlo.
+- **Estado del sistema:** los valores de memoria y de red ya no se cortan; el nombre de la placa de video y la
+  fuente de la temperatura pasan al globo.
+
 ## 1.5.1 — 2026-12-09
 
 ### Corregido

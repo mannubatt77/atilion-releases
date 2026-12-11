@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7839893,
-  "sha256": "ce0913b836e960584463c8e1702a1fa9f6368c306e811f3c67371d8c67221a89",
-  "notes": "Isla dinámica: avisa la canción nueva, muestra lo que suena si no está el widget de música y se presenta la primera vez."
+  "size": 7842453,
+  "sha256": "8a7c687b67c27b1c7d616e6a5ae6acb393de07d58391e43f8c69155f85bd1a3a",
+  "notes": "La isla dinámica ahora tiene lugar aunque la barra esté llena; volumen por app leído como el mezclador de Windows; los valores de memoria y red del panel del sistema ya no se cortan."
 }
