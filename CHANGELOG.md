@@ -3,6 +3,15 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.5.3 — 2026-12-12
+
+### Corregido
+- **Volumen por app:** el control de volumen de cada app se le pide directo a Windows. Antes fallaba con
+  «sesión sin control de volumen» y no aparecía ningún control, ni el de Spotify. Si vuelve a fallar, el
+  mensaje muestra el código de Windows.
+- **La barra de Windows ya no asoma:** al salir de un juego o sacar una captura, Windows la volvía a mostrar
+  unos segundos. Ahora se esconde en cuanto aparece.
+
 ## 1.5.2 — 2026-12-11
 
 ### Corregido
