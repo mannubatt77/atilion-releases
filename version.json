@@ -1,7 +1,7 @@
 {
-  "version": "1.7.4",
+  "version": "1.8.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7922837,
-  "sha256": "1f6cf7df5689dd4bca2f3f5896f8db2a9a2fb77e73039d24bfd3e1722a45d2e6",
-  "notes": "Arreglo: con un estilo de barra nuevo, los paneles llevan el fondo del estilo aunque esté activado el tono del fondo de pantalla."
+  "size": 7932565,
+  "sha256": "978e0799f34898926db2f54d4e6b62d73cf6c2d2a375ece13a9833c7cc715f4e",
+  "notes": "Nuevo: ocho paquetes de estilo inspirados en consolas y dibujos animados (Gris 16 bits, Cartucho, Bolsillo LCD, Plástico translúcido, Negro brillante, Arcade, Dibujo animado, Blanco y verde)."
 }

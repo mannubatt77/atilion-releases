@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.8.0 — 2026-12-12
+
+### Nuevo
+- **Consolas y dibujos:** ocho paquetes que cambian de un toque la barra, los widgets, los paneles y los menús, inspirados en épocas de consolas y en dibujos animados (sin marcas ni personajes): Gris 16 bits, Cartucho, Bolsillo LCD, Plástico translúcido, Negro brillante, Arcade, Dibujo animado y Blanco y verde. Están en Estilo → Consolas y dibujos; los temas también se pueden combinar desde Tema de widgets.
+- Los paquetes claros pasan el texto de la barra, los paneles y los menús a oscuro.
+
 ## 1.7.4 — 2026-12-12
 
 ### Arreglos
