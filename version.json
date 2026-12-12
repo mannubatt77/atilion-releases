@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
+  "version": "1.7.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7891093,
-  "sha256": "17e9491bfa110860a1a0dfbf36c8989c2bb23c64762221281e686c1e723d2f8a",
-  "notes": "Nuevo: papelera en el dock y paneles con el tono del fondo de pantalla. Corregido: el margen de la barra flotante ya no se ve negro."
+  "size": 7920277,
+  "sha256": "bdfeac6915b386d443d973f281e170d5ad29d5d8daf356dc4aa1895e40c2c448",
+  "notes": "Nuevo: widget de Epic Games, seis temas de widgets (Synthwave, Holograma, Magma, Oro, Ártico, Cyberpunk) y seis estilos de barra (Degradé, Medianoche, Neón, Carbono, Aurora, Atardecer)."
 }

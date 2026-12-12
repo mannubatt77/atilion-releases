@@ -3,6 +3,15 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.7.0 — 2026-12-12
+
+### Nuevo
+- **Widget de Epic Games:** tus juegos instalados, el que estás jugando y el último que jugaste. Tocar un juego
+  lo abre con el launcher. Lee lo que Epic deja en tu PC, sin usar tu cuenta. Como Epic no guarda cuándo
+  jugaste cada juego, Atilion lo anota a partir de ahora.
+- **Seis temas de widgets nuevos:** Synthwave, Holograma, Magma, Oro, Ártico y Cyberpunk.
+- **Seis estilos de barra nuevos:** Degradé, Medianoche, Neón, Carbono, Aurora y Atardecer (en Estilo).
+
 ## 1.6.2 — 2026-12-12
 
 ### Nuevo
