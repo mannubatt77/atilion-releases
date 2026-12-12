@@ -3,6 +3,17 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.6.0 — 2026-12-12
+
+### Nuevo
+- **Barra flotante:** separada de los bordes de la pantalla, con esquinas redondeadas. Las ventanas siguen sin
+  taparla y los clics en el margen pasan al escritorio. Se activa en Posición → Flotante (por ahora, solo en la
+  barra principal).
+- **Centro de control:** un ícono nuevo en la cajita de estado abre un panel con Wi-Fi, Bluetooth, modo oscuro,
+  idioma del teclado, recorte de pantalla, pantallas, volumen, brillo y batería. No molestar y luz nocturna
+  quedan en los ajustes rápidos de Windows, porque Windows no deja cambiarlos desde otro programa. El ícono se
+  puede ocultar en Widgets → Barra.
+
 ## 1.5.4 — 2026-12-12
 
 ### Corregido

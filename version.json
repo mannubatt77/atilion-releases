@@ -1,7 +1,7 @@
 {
-  "version": "1.5.4",
+  "version": "1.6.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7846549,
-  "sha256": "9adc2fe84a89847878315ea3030ea1f55109da870c96539ee75b8a6aed541cd1",
-  "notes": "Volumen por app (otro intento): las sesiones de audio se leen a mano y, si Windows no da el control común, se usa el volumen por canal."
+  "size": 7869589,
+  "sha256": "c5b02b7fb6940a20aa1172a275542c03c70bb17b6c7175e5246bb4de4e06df1a",
+  "notes": "Nuevo: barra flotante con esquinas redondeadas (Posición → Flotante) y centro de control con Wi-Fi, Bluetooth, modo oscuro, teclado, recorte, pantallas, volumen, brillo y batería."
 }
