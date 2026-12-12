@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.7.2 — 2026-12-12
+
+### Mejoras
+- **Paneles con el estilo de la barra**: con el tema de widgets de siempre y un estilo de barra nuevo (Degradé, Medianoche, Neón, Carbono, Aurora o Atardecer), los paneles desplegables llevan ese fondo, con su borde y divisores del color de acento. Un tema de widgets elegido y el tono del fondo de pantalla siguen mandando. Se apaga en «Paneles con el estilo de la barra».
+- Los menús de clic derecho toman el mismo fondo que los paneles.
+
 ## 1.7.1 — 2026-12-12
 
 ### Mejoras

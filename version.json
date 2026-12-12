@@ -1,7 +1,7 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7921301,
-  "sha256": "1ce8aa82516e6b11e87d0b02a213d7101d791783d9fc637eb242d0ffba0960b7",
-  "notes": "Mejora: los menús de clic derecho toman el tema de widgets o el estilo de la barra (se puede apagar)."
+  "size": 7922837,
+  "sha256": "766fcacdc7b94ac9fcca1ea2f3de54ebbf810c0cc58c735effc35b2d1bacbf68",
+  "notes": "Mejora: los paneles desplegables llevan el estilo de barra elegido (Degradé, Neón, Carbono…), y los menús combinan con ellos."
 }
