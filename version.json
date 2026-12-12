@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7878293,
-  "sha256": "f01e13d1cffa6f0f55493e2cd639d094f7027544faa30b966a4a0fe3f2abad67",
-  "notes": "Nuevo: estilo «Anillos» para el widget de sistema (CPU, RAM y GPU) y nombre de la app al pasar el mouse por el dock."
+  "size": 7891093,
+  "sha256": "17e9491bfa110860a1a0dfbf36c8989c2bb23c64762221281e686c1e723d2f8a",
+  "notes": "Nuevo: papelera en el dock y paneles con el tono del fondo de pantalla. Corregido: el margen de la barra flotante ya no se ve negro."
 }

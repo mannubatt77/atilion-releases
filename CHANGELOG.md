@@ -3,6 +3,18 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.6.2 — 2026-12-12
+
+### Nuevo
+- **Papelera en el dock:** al final de los íconos. Se ve llena o vacía, se abre con un clic y se vacía desde el
+  clic derecho (con la confirmación de Windows). Los archivos que se le sueltan encima van a la papelera.
+- **Paneles con el tono del fondo de pantalla:** opción en el menú que tiñe los paneles con el color dominante del
+  fondo, siempre oscuro para que se lea.
+
+### Corregido
+- **Barra flotante:** el margen alrededor de la barra se veía negro; ahora se ve el fondo de pantalla. En
+  Windows 11 las esquinas las redondea el propio Windows.
+
 ## 1.6.1 — 2026-12-12
 
 ### Nuevo
