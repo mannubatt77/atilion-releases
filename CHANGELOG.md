@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.7.1 — 2026-12-12
+
+### Mejoras
+- **Menús con estilo**: los menús de clic derecho toman el tema de widgets (el mismo fondo y borde que los paneles, y el tono del fondo de pantalla si está activado); con el tema de widgets de siempre y un estilo de barra nuevo, llevan ese estilo. El resaltado usa tu color de acento. Se apaga en «Menús con el tema y el estilo elegidos»; en el estilo claro quedan como antes.
+
 ## 1.7.0 — 2026-12-12
 
 ### Nuevo
@@ -180,7 +185,7 @@ Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/a
 - **Widget de GitHub:** pull requests que te pidieron revisar, la CI de los tuyos y avisos sin leer, con aviso
   cuando te piden una revisión o falla la CI. Se conecta con un token personal ([instructivo](GITHUB.md)).
 - **Widget de Playnite:** lo que estás jugando, recientes y favoritos de todas tus tiendas; tocás un juego y
-  Playnite lo abre. Necesita la extensión «Atilion» para Playnite ([instructivo](PLAYNITE.md)).
+  Playnite lo abre. Necesita la extensión «Atilion» para Playnite ([instructivo](docs/playnite.md)).
 - **Sección Apps** en el dock: un botón junto a Inicio con tus apps más usadas, sin ocupar lugar en la barra.
   Clic derecho en una app anclada → «Mover a Apps…».
 - **Ícono propio para el Explorador** en el dock (se puede volver al clásico desde el menú).
