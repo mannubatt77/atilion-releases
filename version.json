@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7869589,
-  "sha256": "c5b02b7fb6940a20aa1172a275542c03c70bb17b6c7175e5246bb4de4e06df1a",
-  "notes": "Nuevo: barra flotante con esquinas redondeadas (Posición → Flotante) y centro de control con Wi-Fi, Bluetooth, modo oscuro, teclado, recorte, pantallas, volumen, brillo y batería."
+  "size": 7878293,
+  "sha256": "f01e13d1cffa6f0f55493e2cd639d094f7027544faa30b966a4a0fe3f2abad67",
+  "notes": "Nuevo: estilo «Anillos» para el widget de sistema (CPU, RAM y GPU) y nombre de la app al pasar el mouse por el dock."
 }

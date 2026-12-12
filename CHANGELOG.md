@@ -3,6 +3,15 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.6.1 — 2026-12-12
+
+### Nuevo
+- **Estilo «Anillos» para el widget de sistema:** CPU, RAM y GPU como círculos que se llenan, con el porcentaje
+  adentro. Se ponen ámbar o rojo si la temperatura se acerca al límite de alerta. Se elige en «Estilo del
+  sistema».
+- **Nombre de la app al pasar el mouse:** un cartelito sobre el ícono del dock aparece al instante. En las apps
+  abiertas se va cuando aparece la vista previa. Se apaga desde el menú del dock.
+
 ## 1.6.0 — 2026-12-12
 
 ### Nuevo
