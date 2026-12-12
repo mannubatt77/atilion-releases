@@ -3,6 +3,13 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.5.4 — 2026-12-12
+
+### Corregido
+- **Volumen por app (otro intento):** las sesiones de audio se leen a mano y el control de volumen se pide de
+  dos formas. Si Windows no da el control común, se usa el volumen por canal; en ese caso silenciar una app la
+  pone en 0 y al quitar el silencio vuelve a su nivel anterior.
+
 ## 1.5.3 — 2026-12-12
 
 ### Corregido

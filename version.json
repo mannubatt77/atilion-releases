@@ -1,7 +1,7 @@
 {
-  "version": "1.5.3",
+  "version": "1.5.4",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7845013,
-  "sha256": "e40dc49e9876f0669796cb064b38c26b6789859069a98049b67f7355571fe2a0",
-  "notes": "Volumen por app: el control se pide directo a Windows (antes fallaba con «sesión sin control de volumen»). La barra de Windows ya no asoma al salir de un juego o sacar una captura."
+  "size": 7846549,
+  "sha256": "9adc2fe84a89847878315ea3030ea1f55109da870c96539ee75b8a6aed541cd1",
+  "notes": "Volumen por app (otro intento): las sesiones de audio se leen a mano y, si Windows no da el control común, se usa el volumen por canal."
 }
