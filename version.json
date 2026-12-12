@@ -1,7 +1,7 @@
 {
-  "version": "1.7.3",
+  "version": "1.7.4",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
   "size": 7922837,
-  "sha256": "105fda20b4bef366664d0bdb75130c88d1eb325e0af20b84d17bd5f8dc73d839",
-  "notes": "Arreglo: los paneles y menús ahora sí toman el estilo de barra elegido, aunque haya un tema de widgets."
+  "sha256": "1f6cf7df5689dd4bca2f3f5896f8db2a9a2fb77e73039d24bfd3e1722a45d2e6",
+  "notes": "Arreglo: con un estilo de barra nuevo, los paneles llevan el fondo del estilo aunque esté activado el tono del fondo de pantalla."
 }
