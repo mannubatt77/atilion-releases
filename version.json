@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2",
+  "version": "1.7.3",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
   "size": 7922837,
-  "sha256": "766fcacdc7b94ac9fcca1ea2f3de54ebbf810c0cc58c735effc35b2d1bacbf68",
-  "notes": "Mejora: los paneles desplegables llevan el estilo de barra elegido (Degradé, Neón, Carbono…), y los menús combinan con ellos."
+  "sha256": "105fda20b4bef366664d0bdb75130c88d1eb325e0af20b84d17bd5f8dc73d839",
+  "notes": "Arreglo: los paneles y menús ahora sí toman el estilo de barra elegido, aunque haya un tema de widgets."
 }
