@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.9.1 — 2026-12-13
+
+### Mejoras
+- **Héroes más sutiles:** los íconos, cajitas, marcos de widgets y paneles de los estilos de héroes tienen esquinas redondeadas (mínimo 8 px) y filetes finos y translúcidos, en lugar de esquinas casi rectas y bordes llenos.
+
 ## 1.9.0 — 2026-12-13
 
 ### Nuevo

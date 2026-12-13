@@ -1,7 +1,7 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
   "size": 7961749,
-  "sha256": "f332fdf35dc00a9efc224fcd4e03b4dd2d35ca95773af981eadb7032e5912ead",
-  "notes": "Nuevo: doce estilos inspirados en superhéroes con tramas propias, y los estilos ordenados en categorías."
+  "sha256": "64cc898a2b0ddc3eb5a83d3e9c90eefb9eeeed0bc3e0cded6a767f93179045af",
+  "notes": "Mejora: los estilos de héroes tienen recuadros más sutiles, con esquinas redondeadas y filetes finos."
 }
