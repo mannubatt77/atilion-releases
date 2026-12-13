@@ -1,7 +1,7 @@
 {
-  "version": "1.9.1",
+  "version": "1.10.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7961749,
-  "sha256": "64cc898a2b0ddc3eb5a83d3e9c90eefb9eeeed0bc3e0cded6a767f93179045af",
-  "notes": "Mejora: los estilos de héroes tienen recuadros más sutiles, con esquinas redondeadas y filetes finos."
+  "size": 7976087,
+  "sha256": "61732b921e892fd00a2af4f2a5e28f6a92994e645f2db05d1031b768e04aef93",
+  "notes": "Nuevo: diez estilos de héroes más, entre ellos un HUD holográfico de asistente."
 }

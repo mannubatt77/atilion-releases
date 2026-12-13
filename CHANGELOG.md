@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.10.0 — 2026-12-13
+
+### Nuevo
+- **Diez héroes más:** Asistente HUD (interfaz holográfica cian con retícula, arcos de visor y escaneo), Abismo, Luz esmeralda, Espía, Mercenario, Llamarada, Plata cósmica, Fotón, Ilusión y Simbionte. Motivos curvos y suaves (olas, radar, llamas, nebulosas, zarcillos…), sin nombres, emblemas ni personajes. Están en Estilo → Héroes.
+
 ## 1.9.1 — 2026-12-13
 
 ### Mejoras
