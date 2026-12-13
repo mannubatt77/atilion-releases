@@ -3,6 +3,13 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.15.0 — 2026-12-13
+
+### Mejoras
+- **Tema y forma, separados:** «Estilo» ahora se llama **Tema** y pone los colores de todo (barra, paneles, menús, acento y widgets). «Tema de widgets» ahora es **Forma de widgets** y solo cambia la forma de los botones, con los colores del tema elegido: cualquier forma combina con cualquier tema.
+- **22 formas, con muestra en el menú:** las básicas, las épicas (ahora solo su forma: horizonte, reflejo, brillo desde abajo, doble filete, escarcha y esquinas cortadas) y seis nuevas: Píldora, Esquinas, Subrayado, Contorno, Relieve y Bloque.
+- Si tenías un héroe o una consola como tema de widgets, la forma vuelve a batsistemas y el tema sigue igual.
+
 ## 1.14.1 — 2026-12-13
 
 ### Mejoras

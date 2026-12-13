@@ -1,7 +1,7 @@
 {
-  "version": "1.14.1",
+  "version": "1.15.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 8150679,
-  "sha256": "ed573d82d970f284a52d3b72bf3cf3aada2b5d01621b56ace3b2c1f2f898d9b9",
-  "notes": "Instalador con la marca batsistemas e ícono de Atilion en la app."
+  "size": 8152727,
+  "sha256": "23811adf893d099058b1ceeb70e3347345999cff8cc488f841f3b087755c88f2",
+  "notes": "Tema y forma de widgets separados, con 22 formas que toman los colores del tema."
 }
