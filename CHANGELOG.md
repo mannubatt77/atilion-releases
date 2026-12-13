@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.17.0 — 2026-12-13
+
+### Mejoras
+- **Tema Aluminio:** inspirado en el escritorio de Mac. Barra de vidrio esmerilado (clara u oscura según Windows), filetes finísimos, paneles gris perla o grafito y el azul de sistema como acento.
+- **Forma Vidrio esmerilado:** widgets translúcidos con un filete de luz arriba e íconos en squircle de color, como los de las apps. Combinala con el tema Aluminio para el look completo.
+
 ## 1.16.0 — 2026-12-13
 
 ### Mejoras
