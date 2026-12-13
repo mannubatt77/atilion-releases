@@ -1,7 +1,7 @@
 {
-  "version": "1.14.0",
+  "version": "1.14.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 8021655,
-  "sha256": "d806fa8dae0a2dcfd501697274a1e778c40418c69fd50ea777e8bdd14431bc64",
-  "notes": "Estilos modernos rediseñados con motivo propio y submenús al instante."
+  "size": 8150679,
+  "sha256": "ed573d82d970f284a52d3b72bf3cf3aada2b5d01621b56ace3b2c1f2f898d9b9",
+  "notes": "Instalador con la marca batsistemas e ícono de Atilion en la app."
 }

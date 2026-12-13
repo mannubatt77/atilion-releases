@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.14.1 — 2026-12-13
+
+### Mejoras
+- **Instalador con la marca batsistemas:** ícono de Atilion en el archivo y en la ventana, barra de título oscura, casillas en lima y pie con los servicios.
+- **Ícono de Atilion:** la app ya no muestra el ícono genérico de Windows en el menú Inicio, el explorador y «Aplicaciones instaladas».
+
 ## 1.14.0 — 2026-12-13
 
 ### Mejoras
