@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7932565,
-  "sha256": "978e0799f34898926db2f54d4e6b62d73cf6c2d2a375ece13a9833c7cc715f4e",
-  "notes": "Nuevo: ocho paquetes de estilo inspirados en consolas y dibujos animados (Gris 16 bits, Cartucho, Bolsillo LCD, Plástico translúcido, Negro brillante, Arcade, Dibujo animado, Blanco y verde)."
+  "size": 7961749,
+  "sha256": "f332fdf35dc00a9efc224fcd4e03b4dd2d35ca95773af981eadb7032e5912ead",
+  "notes": "Nuevo: doce estilos inspirados en superhéroes con tramas propias, y los estilos ordenados en categorías."
 }

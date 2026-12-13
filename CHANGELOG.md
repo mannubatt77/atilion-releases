@@ -3,6 +3,14 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.9.0 — 2026-12-13
+
+### Nuevo
+- **Héroes:** doce paquetes inspirados en superhéroes, sin nombres, emblemas ni personajes: Reactor, Héroe clásico, Trueno, Noche gótica, Hechicero, Aura, Furia verde, Telaraña, Rayo veloz, Amazona, Estrella y Garra. Cada uno tiene una trama dibujada (rayos, runas, telaraña, ciudad de noche, estelas…) en la barra y, más suave, en los paneles y menús. Con el paquete completo, los botones e insignias toman el color del héroe.
+
+### Mejoras
+- **Estilos en categorías:** el menú Estilo queda en clásicos, Modernos, Consolas y dibujos y Héroes; Tema de widgets, en Básicos, Épicos, Consolas y dibujos y Héroes.
+
 ## 1.8.0 — 2026-12-12
 
 ### Nuevo
