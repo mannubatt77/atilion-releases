@@ -3,6 +3,15 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.16.0 — 2026-12-13
+
+### Mejoras
+- **Tipografía elegible:** menú nuevo con clásicas (Segoe UI, Bahnschrift, IBM Plex Sans, Nunito, Space Grotesk, Lexend, JetBrains Mono) y épicas (Orbitron, Audiowide, Rajdhani, Bebas Neue, Russo One, Atilion Pixel y VT323). Todas de libre uso (licencia OFL), incluidas con sus licencias.
+- **Música:** estilos Onda, Casete, Carátula y Marquesina.
+- **Reloj:** estilos Analógico, Tarjetas, Anillo del día, Matriz de LED y En palabras.
+- **Clima:** estilos Animado, Termómetro, Próximas horas y Cielo.
+- **Sistema:** estilos Barras, Gráfico en vivo, Medidores, Celdas y Semáforo (con el disco de Windows).
+
 ## 1.15.0 — 2026-12-13
 
 ### Mejoras

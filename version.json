@@ -1,7 +1,7 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 8152727,
-  "sha256": "23811adf893d099058b1ceeb70e3347345999cff8cc488f841f3b087755c88f2",
-  "notes": "Tema y forma de widgets separados, con 22 formas que toman los colores del tema."
+  "size": 9352343,
+  "sha256": "bc9bdf1741d006e92070a5413f07a1ec4c000b7ee969dff85911d885b9e8597f",
+  "notes": "Tipografía elegible y estilos nuevos para música, reloj, clima y sistema."
 }
