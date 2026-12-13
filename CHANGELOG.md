@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.11.0 — 2026-12-13
+
+### Nuevo
+- **Guerreros del ki:** once estilos inspirados en luchadores de anime y sus transformaciones, solo por colores y energía (sin nombres, emblemas ni personajes): Gi naranja, Melena dorada, Aura azul, Plata serena, Príncipe guerrero, Guerrero verde, Emperador helado, Bio, Rosa mágico, Onda de energía y Aura legendaria. Tramas de aura de ki, chispas, placas de armadura, vapor, remolinos y un rayo de energía. Están en Estilo → Guerreros del ki.
+
 ## 1.10.0 — 2026-12-13
 
 ### Nuevo
