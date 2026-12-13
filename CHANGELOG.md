@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.14.0 — 2026-12-13
+
+### Mejoras
+- **Estilos modernos rediseñados:** cada uno tiene ahora su motivo en la barra, los menús y los paneles: cintas de luz en curva (Degradé), cielo con estrellas y luna (Medianoche), tubo de neón con núcleo blanco (Neón), trenzado de fibra con brillo (Carbono), cortinas de luz que ondulan (Aurora) y sol retro en franjas sobre sierras (Atardecer). Degradé, Medianoche y Neón siguen el color de acento.
+- **Submenús al instante:** se quitó la animación de aparición.
+
 ## 1.13.1 — 2026-12-13
 
 ### Arreglos

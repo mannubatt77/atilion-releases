@@ -1,7 +1,7 @@
 {
-  "version": "1.13.1",
+  "version": "1.14.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 8013975,
-  "sha256": "52bcae024d0541ab0b73908db95fcbb9ee78fbf03ccd4a5d5ebc98d224c71715",
-  "notes": "Clic derecho y menús más rápidos con los estilos de héroes, guerreros y consolas."
+  "size": 8021655,
+  "sha256": "d806fa8dae0a2dcfd501697274a1e778c40418c69fd50ea777e8bdd14431bc64",
+  "notes": "Estilos modernos rediseñados con motivo propio y submenús al instante."
 }
