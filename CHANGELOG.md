@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.13.1 — 2026-12-13
+
+### Arreglos
+- **Clic derecho y menús más rápidos:** con los estilos de héroes, guerreros y consolas, los menús y paneles redibujaban la trama de fondo cada vez que se abrían. Ahora la trama se prepara una sola vez como imagen y se ve igual.
+
 ## 1.13.0 — 2026-12-13
 
 ### Mejoras

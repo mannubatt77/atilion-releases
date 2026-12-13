@@ -1,7 +1,7 @@
 {
-  "version": "1.13.0",
+  "version": "1.13.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 8012951,
-  "sha256": "878520743f35dca66b59afb48a2a17f3410783e99e44712e66f5f3c8fe7dea0e",
-  "notes": "Mejora: los paquetes de consolas y dibujos rediseñados, cada uno con su trama propia y su color de acento."
+  "size": 8013975,
+  "sha256": "52bcae024d0541ab0b73908db95fcbb9ee78fbf03ccd4a5d5ebc98d224c71715",
+  "notes": "Clic derecho y menús más rápidos con los estilos de héroes, guerreros y consolas."
 }
