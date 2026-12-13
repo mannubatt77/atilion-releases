@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.13.0 — 2026-12-13
+
+### Mejoras
+- **Consolas y dibujos rediseñados:** cada paquete tiene ahora su trama en la barra y en los paneles: rejilla y botones (Gris 16 bits), píxeles de 8 bits (Cartucho), matriz de puntos LCD (Bolsillo LCD), burbujas sobre un corte uva y menta (Plástico translúcido), reflejo de piano y luz azul (Negro brillante), piso de neón en perspectiva (Arcade), nubes con contorno negro (Dibujo animado) y estelas verdes (Blanco y verde). Esquinas más suaves y, con el paquete completo, el acento del color de la consola.
+
 ## 1.12.0 — 2026-12-13
 
 ### Mejoras

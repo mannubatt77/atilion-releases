@@ -1,7 +1,7 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 8002711,
-  "sha256": "53f05be6a1704714ce007da30ac7659935552f5cf7366ee5a25f8f71f54226a6",
-  "notes": "Mejora: los estilos de héroes rediseñados, con colores más vivos, cortes de color y tramas más marcadas."
+  "size": 8012951,
+  "sha256": "878520743f35dca66b59afb48a2a17f3410783e99e44712e66f5f3c8fe7dea0e",
+  "notes": "Mejora: los paquetes de consolas y dibujos rediseñados, cada uno con su trama propia y su color de acento."
 }
