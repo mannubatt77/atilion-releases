@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.11.1 — 2026-12-13
+
+### Mejoras
+- **Guerreros del ki rediseñados:** cada uno tiene ahora un motivo propio y colores más fuertes: bloque naranja con franja azul y líneas de impacto, aura dorada en puntas con chispas, llamas cian en dos tonos, aire caliente ondulante, hombreras blancas curvas, capa al viento, cúpulas brillantes con gema, anillos de presión en el rayo y rocas que levitan. El texto se sigue leyendo bien.
+
 ## 1.11.0 — 2026-12-13
 
 ### Nuevo

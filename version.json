@@ -1,7 +1,7 @@
 {
-  "version": "1.11.0",
+  "version": "1.11.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7983767,
-  "sha256": "2004bd073026a2adf5bfbf7bccc89ec1378efb90b8683216d3a61c5df21a1668",
-  "notes": "Nuevo: once estilos «Guerreros del ki», inspirados en luchadores de anime y sus auras de energía."
+  "size": 7992471,
+  "sha256": "8bcde3848322e20578e078d5c8574a5de8866e6aa772d18d1fc03cb2fa24b1d2",
+  "notes": "Mejora: los estilos «Guerreros del ki» rediseñados, cada uno con su motivo propio y colores más fuertes."
 }
