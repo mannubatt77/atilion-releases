@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.12.0 — 2026-12-13
+
+### Mejoras
+- **Héroes rediseñados:** colores más vivos, cortes en diagonal de color pleno (Aura, Telaraña, Amazona, Mercenario, Fotón), franjas de color en el borde (Reactor, Furia verde, Amazona) y tramas más marcadas: capa roja al viento, nubes de tormenta, reflector sobre la ciudad, brasas, grietas que brillan, chispas y zarpazos curvos en lugar de líneas rectas. El texto se sigue leyendo bien.
+
 ## 1.11.1 — 2026-12-13
 
 ### Mejoras

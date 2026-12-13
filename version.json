@@ -1,7 +1,7 @@
 {
-  "version": "1.11.1",
+  "version": "1.12.0",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 7992471,
-  "sha256": "8bcde3848322e20578e078d5c8574a5de8866e6aa772d18d1fc03cb2fa24b1d2",
-  "notes": "Mejora: los estilos «Guerreros del ki» rediseñados, cada uno con su motivo propio y colores más fuertes."
+  "size": 8002711,
+  "sha256": "53f05be6a1704714ce007da30ac7659935552f5cf7366ee5a25f8f71f54226a6",
+  "notes": "Mejora: los estilos de héroes rediseñados, con colores más vivos, cortes de color y tramas más marcadas."
 }
