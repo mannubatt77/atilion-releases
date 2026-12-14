@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.18.3 — 2026-12-14
+
+### Mejoras
+- **Centro de control desde el ícono de red:** tocar las barritas del Wi-Fi abre el centro de control de Atilion (Wi-Fi, Bluetooth, modo oscuro, teclado, volumen y brillo). Se quitó el botón aparte, así la barra tiene uno menos. Los ajustes rápidos de Windows siguen en el mismo panel.
+
 ## 1.18.2 — 2026-12-14
 
 ### Mejoras

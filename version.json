@@ -1,7 +1,7 @@
 {
-  "version": "1.18.2",
+  "version": "1.18.3",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9355927,
-  "sha256": "4247890060f84e283decb82458c20ae3aef50511c284861c646af59df71e8852",
-  "notes": "Menús al instante: el menú del clic derecho ya no aparece de a poco."
+  "size": 9355415,
+  "sha256": "2ec3f636102009a69622372f201ba9022cb4b15a9f400148a05def9b67dfc0b4",
+  "notes": "El ícono de red abre el centro de control de Atilion; se quitó el botón aparte."
 }
