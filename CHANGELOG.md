@@ -3,6 +3,14 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.18.0 — 2026-12-14
+
+### Mejoras
+- **Tema Cristal:** barra 100 % transparente, sin tinte ni desenfoque, con vidrio solo en los bordes (un filo de luz y un reflejo suave). Una sombra tenue detrás del texto lo deja leer sobre cualquier fondo.
+- **La tecla Windows abre el buscador de Atilion (opcional):** clic derecho en la barra → «La tecla Windows abre el buscador de Atilion». Las combinaciones (Win+E, Win+D…) siguen siendo de Windows, y el menú Inicio de Windows queda en el logo de inicio o Ctrl+Esc. En juegos y con la sesión bloqueada no se toca.
+- **Centro de control de Windows desde el ícono de red:** se quitó el botón del centro de control propio; las barritas del Wi-Fi abren el de Windows.
+- **Menos consumo:** con la barra oculta o la sesión bloqueada se pausan las animaciones (disco, ecualizador, clima); las imágenes de los temas con dibujo ya no se regeneran al cambiar cualquier opción; los estilos de sistema y del reloj solo se redibujan cuando cambia lo que se ve.
+
 ## 1.17.0 — 2026-12-13
 
 ### Mejoras
