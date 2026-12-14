@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.18.1 — 2026-12-14
+
+### Cambios
+- Se vuelve a lo de 1.17.0 y se conserva solo el **tema Cristal**. Vuelve el botón del centro de control propio, y se quitan la opción de la tecla Windows y los ajustes de consumo de 1.18.0.
+
 ## 1.18.0 — 2026-12-14
 
 ### Mejoras

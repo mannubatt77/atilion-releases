@@ -32,8 +32,6 @@ Solo para mostrarlo en la barra:
 - Las lecturas de programas de sensores que tengas abiertos (MSI Afterburner, RivaTuner, HWiNFO, Core Temp,
   AIDA64, LibreHardwareMonitor), para temperaturas y cuadros por segundo.
 - El texto que tengas seleccionado, **solo cuando apretás el atajo del traductor** (lo copia al portapapeles).
-- Si activás «La tecla Windows abre el buscador de Atilion», Atilion escucha el teclado **solo para saber si
-  apretaste la tecla Windows sola**. No mira qué escribís, no guarda nada y no envía nada.
 
 ## A qué servicios se conecta
 

@@ -1,7 +1,7 @@
 {
-  "version": "1.18.0",
+  "version": "1.18.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9340567,
-  "sha256": "c7844c98ec24e2483871c3a0d072296dec6ffff35c0ed23d846197d56e836427",
-  "notes": "Tema Cristal (100 % transparente, vidrio en los bordes), tecla Windows → buscador (opcional), el ícono de red abre el centro de control de Windows y menos consumo."
+  "size": 9356439,
+  "sha256": "25f6263c03264487bd715d56077c897e9ccf7e94923646b4e476eb7789333392",
+  "notes": "Vuelve a lo de 1.17.0 y conserva solo el tema Cristal (barra 100 % transparente con vidrio en los bordes)."
 }
