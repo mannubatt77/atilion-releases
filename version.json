@@ -1,7 +1,7 @@
 {
-  "version": "1.18.1",
+  "version": "1.18.2",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9356439,
-  "sha256": "25f6263c03264487bd715d56077c897e9ccf7e94923646b4e476eb7789333392",
-  "notes": "Vuelve a lo de 1.17.0 y conserva solo el tema Cristal (barra 100 % transparente con vidrio en los bordes)."
+  "size": 9355927,
+  "sha256": "4247890060f84e283decb82458c20ae3aef50511c284861c646af59df71e8852",
+  "notes": "Menús al instante: el menú del clic derecho ya no aparece de a poco."
 }

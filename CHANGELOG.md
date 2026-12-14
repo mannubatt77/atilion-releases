@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.18.2 — 2026-12-14
+
+### Mejoras
+- **Menús al instante:** el menú del clic derecho ya no aparece de a poco. Usaba el fundido de menús de Windows; ahora se abre de golpe en toda la app.
+
 ## 1.18.1 — 2026-12-14
 
 ### Cambios
