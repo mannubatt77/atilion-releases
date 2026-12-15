@@ -1,7 +1,7 @@
 {
-  "version": "1.18.3",
+  "version": "1.18.4",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9355415,
-  "sha256": "2ec3f636102009a69622372f201ba9022cb4b15a9f400148a05def9b67dfc0b4",
-  "notes": "El ícono de red abre el centro de control de Atilion; se quitó el botón aparte."
+  "size": 9357975,
+  "sha256": "20a09292135b942e145c01e2b7898231a43107d2bc2a8e3dff2700d03a00ae59",
+  "notes": "Menos consumo sin cambiar cómo se ve: GPU cada 2 s, animaciones en pausa con la barra oculta y menos redibujos."
 }

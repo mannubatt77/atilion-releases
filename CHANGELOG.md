@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.18.4 — 2026-12-15
+
+### Mejoras
+- **Menos consumo, sin cambiar cómo se ve:** el uso de la GPU (lo más caro de leer) se actualiza cada 2 s; con la barra oculta o la sesión bloqueada se pausan las animaciones (disco, ecualizador, clima); el clima animado se detiene si el widget está apagado; las imágenes de los temas con dibujo se generan una sola vez; los estilos de sistema y del reloj solo se redibujan cuando cambia lo que se ve.
+
 ## 1.18.3 — 2026-12-14
 
 ### Mejoras
