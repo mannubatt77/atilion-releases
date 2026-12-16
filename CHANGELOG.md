@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.18.5 — 2026-12-16
+
+### Mejoras
+- **Diagnóstico de consumo:** en el menú de la barra, «Copiar diagnóstico de consumo» copia qué parte de Atilion usó más CPU en el último minuto (cada widget por separado, y el dibujo y las tareas de fondo). No se guarda ni se envía nada.
+- **Menos redibujos:** el latido de lo que está en curso, el punto de la isla en un partido en vivo y el relámpago del clima animado ya no redibujan la barra 60 veces por segundo. Se ven igual.
+
 ## 1.18.4 — 2026-12-15
 
 ### Mejoras

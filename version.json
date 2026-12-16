@@ -1,7 +1,7 @@
 {
-  "version": "1.18.4",
+  "version": "1.18.5",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9357975,
-  "sha256": "20a09292135b942e145c01e2b7898231a43107d2bc2a8e3dff2700d03a00ae59",
-  "notes": "Menos consumo sin cambiar cómo se ve: GPU cada 2 s, animaciones en pausa con la barra oculta y menos redibujos."
+  "size": 9364631,
+  "sha256": "f250cc14dfcdb7d2b1c14c0a95a53586905afea16f51f44ec89dafcfc00df057",
+  "notes": "Diagnóstico de consumo en el menú y menos redibujos en algunas animaciones."
 }
