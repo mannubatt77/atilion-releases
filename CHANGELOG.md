@@ -3,6 +3,14 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.19.0 — 2026-12-17
+
+### Novedades
+- **Widgets distintos en cada pantalla:** en «Monitor donde va la barra → Widgets en cada pantalla» elegís qué widgets van en la barra de cada otra pantalla (junto al reloj). Si esa pantalla se desconecta, vuelven solos a la barra principal. Sin elegir nada, todo queda como antes.
+
+### Arreglos
+- **Epic Games decía «no instalado»** cuando el launcher estaba en otra carpeta o disco. Ahora lo encuentra por el enlace de Epic que registra Windows, por Aplicaciones instaladas y por la lista de juegos del launcher.
+
 ## 1.18.6 — 2026-12-17
 
 ### Mejoras
