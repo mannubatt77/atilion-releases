@@ -1,7 +1,7 @@
 {
-  "version": "1.19.0",
+  "version": "1.19.1",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9376407,
-  "sha256": "708d48efcd280833a80a5ac902025c90430d03c6366e0d35ee655f049bb0f652",
-  "notes": "Widgets distintos en cada pantalla y Epic Games detectado aunque esté instalado en otra carpeta."
+  "size": 9377431,
+  "sha256": "e8888d75d039793625c2d2121d2438986a0b13edb62c425fa21482486845ee64",
+  "notes": "La barra vuelve sola a su lugar después de una captura de pantalla."
 }

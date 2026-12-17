@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.19.1 — 2026-12-17
+
+### Arreglos
+- **La barra quedaba corrida hacia arriba después de una captura de pantalla** (había que apagar y prender «Flotante»). Ahora vuelve sola a su lugar.
+
 ## 1.19.0 — 2026-12-17
 
 ### Novedades
