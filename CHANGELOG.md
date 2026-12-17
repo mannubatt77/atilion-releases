@@ -3,6 +3,11 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.18.6 — 2026-12-17
+
+### Mejoras
+- **Diagnóstico de consumo más completo:** ahora también dice qué animaciones están corriendo, qué hilos están más ocupados y qué estilos tenés elegidos, para encontrar lo que más gasta sin tocar nada a ciegas.
+
 ## 1.18.5 — 2026-12-16
 
 ### Mejoras
