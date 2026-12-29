@@ -3,6 +3,16 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.19.3 — 2026-12-29
+
+### Arreglos
+- **El widget de Playnite podía mostrar un solo juego.** Ahora muestra toda la biblioteca: primero los instalados y después los que no (hasta 120). Tocar uno sin instalar abre su ficha en Playnite.
+- Si la extensión de Playnite es de una versión anterior, el widget lo avisa y trae el botón «Actualizar extensión».
+- Los juegos sin carátula ni fondo muestran su ícono, y volvieron los íconos de «Jugar» y «Abrir Playnite».
+
+### Extensión de Playnite 1.2
+- Pasa toda la biblioteca. Se actualiza aparte: descargá AtilionPlaynite.pext, abrilo y reiniciá Playnite.
+
 ## 1.19.2 — 2026-12-29
 
 ### Novedades

@@ -1,6 +1,6 @@
 # Playnite en Atilion
 
-El widget **Juegos de Playnite** muestra en la barra lo que estás jugando, tus juegos recientes y tus favoritos,
+El widget **Juegos de Playnite** muestra en la barra el último juego que jugaste y las carátulas de tu biblioteca,
 de todas las tiendas y emuladores que tengas en [Playnite](https://playnite.link) (Steam, Epic, GOG, Xbox, EA,
 Ubisoft, emuladores…). Tocás un juego y Playnite lo abre.
 
@@ -15,9 +15,15 @@ Ubisoft, emuladores…). Tocás un juego y Playnite lo abre.
 En unos segundos aparecen tus juegos. Si el widget sigue diciendo «conectar Playnite», abrí Playnite una vez más
 (la lista se actualiza al abrirlo, al cerrar un juego y al actualizar la biblioteca).
 
+## Actualizar la extensión
+
+Si el widget muestra «Actualizar extensión», descargá el archivo de nuevo, abrilo con doble clic y reiniciá Playnite.
+La versión 1.2 es la que muestra toda la biblioteca.
+
 ## Qué hace la extensión
 
-- Escribe la lista de tus juegos recientes y favoritos (nombre, tienda, horas jugadas, última vez, ícono) en
+- Escribe la lista de tus juegos (hasta 120, los instalados primero: nombre, tienda, horas jugadas, última vez y
+  dónde están su carátula, fondo e ícono) en
   `%LOCALAPPDATA%\AtilionPlaynite\juegos.json`. Atilion solo lee ese archivo.
 - No envía nada a internet, no modifica tu biblioteca ni la configuración de Playnite.
 - Para quitarla: Playnite → Complementos → Extensiones → Atilion → Desinstalar.

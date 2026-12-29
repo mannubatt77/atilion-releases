@@ -1,7 +1,7 @@
 {
-  "version": "1.19.2",
+  "version": "1.19.3",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9363095,
-  "sha256": "281d2a3f0ef4b1e3d90e6a825f43298efa41c1cc4a36e7a347c7ee5de4483e64",
-  "notes": "El widget de Playnite ahora se ve como el de Steam: último juego en grande y carátulas de tus juegos instalados."
+  "size": 9363607,
+  "sha256": "4326c7fdc46981596ddf6eda5c9bffec61f0bfdd5cfad91c77e8c20c13664e68",
+  "notes": "El widget de Playnite muestra toda tu biblioteca y avisa si hay que actualizar la extensión."
 }
