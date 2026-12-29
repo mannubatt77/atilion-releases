@@ -1,7 +1,7 @@
 {
-  "version": "1.19.1",
+  "version": "1.19.2",
   "url": "https://github.com/mannubatt77/atilion-releases/raw/main/AtilionSetup.exe",
-  "size": 9377431,
-  "sha256": "e8888d75d039793625c2d2121d2438986a0b13edb62c425fa21482486845ee64",
-  "notes": "La barra vuelve sola a su lugar después de una captura de pantalla."
+  "size": 9363095,
+  "sha256": "281d2a3f0ef4b1e3d90e6a825f43298efa41c1cc4a36e7a347c7ee5de4483e64",
+  "notes": "El widget de Playnite ahora se ve como el de Steam: último juego en grande y carátulas de tus juegos instalados."
 }

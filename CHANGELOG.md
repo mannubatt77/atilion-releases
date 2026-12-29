@@ -3,6 +3,12 @@
 Todas las versiones de Atilion (antes **Franja**). Formato: lo nuevo primero.
 Las versiones se publican en [atilion-releases](https://github.com/mannubatt77/atilion-releases).
 
+## 1.19.2 — 2026-12-29
+
+### Novedades
+- **Widget de Playnite con el diseño del de Steam**: el último juego en grande con su fondo y el botón «Jugar», y abajo la grilla de carátulas de tus juegos instalados.
+- **Extensión de Atilion para Playnite 1.1** ([AtilionPlaynite.pext](https://github.com/mannubatt77/atilion-releases/raw/main/AtilionPlaynite.pext)): ahora pasa también los juegos instalados y la imagen de fondo. Para actualizarla, abrí el archivo nuevo con Playnite abierto y reinicialo.
+
 ## 1.19.1 — 2026-12-17
 
 ### Arreglos
